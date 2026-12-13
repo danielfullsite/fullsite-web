@@ -460,4 +460,8 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://fullsite.mx/en/terminos"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fullsite.mx/terminos"/>
   </url>
+  <url>
+    <loc>https://fullsite.mx/talento/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
 </urlset>
